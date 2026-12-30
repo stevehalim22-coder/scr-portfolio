@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV. SEMBILAN CIPTA RAYA (SCR) — Spesialis Marka Jalan &amp; Keselamatan Lalu Lintas</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    },
+                    colors: {
+                        apple: {
+                            bg: '#FFFFFF',
+                            surface: '#F5F5F7',
+                            dark: '#000000',
+                            darkSurface: '#141416',
+                            text: '#1D1D1F',
+                            muted: '#86868B',
+                            orange: '#FF7900',
+                            yellow: '#F5B800'
+                        }
+                    },
+                    letterSpacing: {
+                        tightest: '-0.035em',
+                        tighter: '-0.025em',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Apple-inspired styling & micro-interactions */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #1D1D1F;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Glassmorphism Navigation */
+        .apple-nav {
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Card Hover Micro-interaction */
+        .bento-card {
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.09);
+        }
+        .bento-card-dark:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 24px 48px -12px rgba(255, 121, 0, 0.22);
+        }
+
+        /* Custom Range Slider for Retroreflectivity Comparison */
+        input[type="range"].apple-slider {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: ew-resize;
+            touch-action: none;
+        }
+        input[type="range"].apple-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #FFFFFF;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+            cursor: ew-resize;
+            border: 2px solid #FF7900;
+        }
+
+        #portfolioGrid {
+            scrollbar-width: none;
+            scroll-behavior: smooth;
+        }
+        #portfolioGrid::-webkit-scrollbar {
+            display: none;
+        }
+        .portfolio-heading {
+            position: relative;
+            width: fit-content;
+            padding-bottom: 14px;
+        }
+        .portfolio-heading::after {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 76px;
+            height: 5px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #F5B800 0 68%, #FFFFFF 68% 82%, #FF7900 82%);
+            content: "";
+        }
+        .portfolio-card {
+            flex: 0 0 82%;
+            scroll-snap-align: start;
+        }
+        .portfolio-card img {
+            transition: transform 700ms cubic-bezier(0.2, 0.65, 0.3, 1);
+        }
+        .portfolio-card:hover img,
+        .portfolio-card:focus-visible img {
+            transform: scale(1.07);
+        }
+        .portfolio-card:focus-visible {
+            outline: 3px solid #FF7900;
+            outline-offset: 4px;
+        }
+        @media (min-width: 640px) {
+            .portfolio-card { flex-basis: calc(50% - 10px); }
+        }
+        @media (min-width: 1024px) {
+            .portfolio-card { flex-basis: calc(33.333% - 14px); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #portfolioGrid { scroll-behavior: auto; }
+            .portfolio-card img { transition: none; }
+            .reveal,
+            .reveal.active {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+    </style>
+</head>
+<body class="selection:bg-[#FF7900] selection:text-[#1D1D1F]">
+
+    <!-- 1. STICKY GLASSMORPHISM NAVBAR -->
+    <header class="apple-nav fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-14 sm:h-16">
+                <!-- Brand Logo: SCR -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-8 h-8 rounded-full bg-[#FF7900] flex items-center justify-center relative overflow-hidden shadow-sm">
+                        <img src="assets/scr-logo.png" alt="" aria-hidden="true" class="h-full w-full object-contain">
+                    </div>
+                    <div class="leading-none">
+                        <span class="font-bold text-base tracking-tight text-[#1D1D1F] block">SCR</span>
+                        <span class="text-[9px] font-medium tracking-wider text-[#86868B] uppercase block">Sembilan Cipta Raya</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-7 text-xs font-medium text-[#1D1D1F]/80">
+                    <a href="#teknologi" class="hover:text-[#1D1D1F] transition-colors">Teknologi</a>
+                    <a href="#peralatan" class="hover:text-[#1D1D1F] transition-colors">Peralatan</a>
+                    <a href="#material" class="hover:text-[#1D1D1F] transition-colors">Material</a>
+                    <a href="#portofolio" class="hover:text-[#1D1D1F] transition-colors">Portofolio</a>
+                    <a href="#legalitas" class="hover:text-[#1D1D1F] transition-colors">Legalitas</a>
+                    <a href="#kalkulator" class="hover:text-[#1D1D1F] transition-colors">Kalkulator</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu Trigger -->
+                <div class="flex items-center gap-3">
+                    <a href="#hubungi" class="inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-medium bg-[#000000] text-white hover:bg-[#FF7900] transition-colors duration-300 shadow-sm">
+                        Hubungi Kami
+                    </a>
+                    <button id="mobileMenuBtn" aria-label="Menu" class="lg:hidden p-2 rounded-lg text-[#1D1D1F] hover:bg-black/5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white/95 backdrop-blur-xl border-b border-gray-200 px-6 py-4 space-y-3">
+            <a href="#teknologi" class="block text-sm font-medium text-[#1D1D1F] py-1">Teknologi</a>
+            <a href="#peralatan" class="block text-sm font-medium text-[#1D1D1F] py-1">Peralatan</a>
+            <a href="#material" class="block text-sm font-medium text-[#1D1D1F] py-1">Material</a>
+            <a href="#portofolio" class="block text-sm font-medium text-[#1D1D1F] py-1">Portofolio</a>
+            <a href="#legalitas" class="block text-sm font-medium text-[#1D1D1F] py-1">Legalitas</a>
+            <a href="#kalkulator" class="block text-sm font-medium text-[#1D1D1F] py-1">Kalkulator</a>
+            <a href="#hubungi" class="block text-sm font-medium text-[#C45100] py-1">Hubungi Kami</a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION & SIMULASI JALAN MALAM INTERAKTIF -->
+    <section class="pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+        <div class="reveal">
+            <p class="inline-flex items-center px-3.5 py-1 rounded-full bg-[#F5F5F7] text-xs font-semibold tracking-wide text-[#1D1D1F] uppercase mb-6">
+                CV. Sembilan Cipta Raya | Est. 1993
+            </p>
+            
+            <h1 class="text-4xl sm:text-6xl lg:text-[76px] font-bold tracking-tightest text-[#1D1D1F] leading-[1.05] max-w-5xl mx-auto">
+                Presisi di setiap garis.<br>Keselamatan di setiap kilometer.
+            </h1>
+            
+            <p class="mt-6 text-base sm:text-xl font-normal text-[#86868B] max-w-3xl mx-auto leading-relaxed tracking-tight">
+                <span class="text-[#1D1D1F] font-medium">CV. Sembilan Cipta Raya</span> — Spesialis Marka Jalan &amp; Rekayasa Keselamatan Lalu Lintas sejak 1993 di Makassar, melayani Sulawesi Selatan, Kalimantan Timur (IKN), hingga Papua.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#portofolio" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-[#FF7900] hover:bg-[#E66B00] text-[#1D1D1F] font-medium text-sm sm:text-base transition-all duration-300 shadow-lg shadow-orange-600/20">
+                    Lihat Portofolio Proyek
+                </a>
+                <a href="#hubungi" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-[#F5F5F7] hover:bg-gray-200/80 text-[#1D1D1F] font-medium text-sm sm:text-base transition-all duration-300 flex items-center justify-center gap-1.5">
+                    Konsultasi &amp; Penawaran
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Interactive Perspective Highway Canvas Showcase -->
+        <div class="reveal mt-12 sm:mt-16 relative rounded-[28px] sm:rounded-[36px] overflow-hidden bg-[#000000] shadow-2xl border border-black/10">
+            <!-- Top Overlay Badge -->
+            <div class="absolute top-4 left-4 sm:top-6 sm:left-6 z-10 flex items-center bg-black/60 backdrop-blur-md border border-white/10 px-3.5 py-1.5 rounded-full">
+                <span class="text-[11px] sm:text-xs font-medium text-white/90">Simulasi Interaktif: Gerakkan kursor/jari untuk menyorot lampu kendaraan</span>
+            </div>
+
+            <!-- Highway Canvas Container -->
+            <div class="w-full h-[340px] sm:h-[470px] lg:h-[520px] relative cursor-crosshair" id="heroCanvasContainer">
+                <canvas id="highwayCanvas" class="w-full h-full block"></canvas>
+            </div>
+
+            <!-- Bottom Spec Strip inside Hero Frame -->
+            <div class="bg-[#111113] border-t border-white/10 px-6 py-4 flex flex-wrap items-center justify-between gap-4 text-left">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-[#86868B] block">Material Utama</span>
+                    <span class="text-sm sm:text-base font-semibold text-white">Thermoplastic 9Line &amp; SWARCO SolidPlus 30</span>
+                </div>
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-[#86868B] block">Ketebalan Standar</span>
+                    <span class="text-sm sm:text-base font-semibold text-[#F5B800]">2.0 mm – 3.0 mm (AASHTO M249)</span>
+                </div>
+                <div class="hidden sm:block">
+                    <span class="text-[11px] uppercase tracking-wider text-[#86868B] block">Cakupan Wilayah</span>
+                    <span class="text-sm sm:text-base font-semibold text-white">Sulsel | Kaltim (IKN) | Mimika–Timika</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. KEY STATS & MENGAPA MEMILIH KAMI (APPLE-STYLE BENTO GRID) -->
+    <section class="py-16 sm:py-24 bg-[#F5F5F7] border-y border-black/5 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <!-- Key Stats Row -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-8 text-center mb-16">
+                <div class="reveal">
+                    <div class="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tightest text-[#1D1D1F]">30<span class="text-[#F5B800]">+</span></div>
+                    <p class="mt-2 text-base sm:text-lg font-semibold text-[#1D1D1F]">Tahun Pengalaman</p>
+                    <p class="mt-1 text-xs sm:text-sm text-[#86868B]">Berdiri sejak 1993 di Makassar, Sulawesi Selatan</p>
+                </div>
+                <div class="reveal">
+                    <div class="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tightest text-[#1D1D1F]">50.000<span class="text-[#C45100]">+</span></div>
+                    <p class="mt-2 text-base sm:text-lg font-semibold text-[#1D1D1F]">KM Jalan Tercakup</p>
+                    <p class="mt-1 text-xs sm:text-sm text-[#86868B]">Proyek Sulsel, Kaltim (IKN), hingga Mimika–Timika</p>
+                </div>
+                <div class="reveal">
+                    <div class="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tightest text-[#1D1D1F]">99<span class="text-[#F5B800]">%</span></div>
+                    <p class="mt-2 text-base sm:text-lg font-semibold text-[#1D1D1F]">Kepuasan Klien</p>
+                    <p class="mt-1 text-xs sm:text-sm text-[#86868B]">Kemitraan jangka panjang dengan kontraktor BUMN &amp; swasta</p>
+                </div>
+            </div>
+
+            <!-- Bento Grid Keunggulan -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <div class="reveal bento-card md:col-span-7 bg-white rounded-[28px] p-8 sm:p-10 flex flex-col justify-between border border-black/5">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-[#F5F5F7] text-[11px] font-semibold text-[#C45100] uppercase mb-4">Kemitraan yang Andal</span>
+                        <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#1D1D1F]">Tim Shift Malam &amp; Material Fast-Cure</h3>
+                        <p class="mt-3 text-sm sm:text-base text-[#86868B] leading-relaxed">
+                            Kami menggunakan tim aplikasi berganda yang beroperasi pada shift malam, didukung mesin otomatis berkapasitas produksi tinggi serta material <em class="text-[#1D1D1F] not-italic font-medium">fast-cure</em> (cepat kering) agar lalu lintas tetap lancar.
+                        </p>
+                    </div>
+                    <div class="mt-8 flex flex-wrap gap-2">
+                        <span class="px-3.5 py-1.5 rounded-full bg-[#F5F5F7] text-xs font-medium text-[#1D1D1F]">Minim Gangguan Lalu Lintas</span>
+                        <span class="px-3.5 py-1.5 rounded-full bg-[#F5F5F7] text-xs font-medium text-[#1D1D1F]">Kapasitas Produksi Tinggi</span>
+                        <span class="px-3.5 py-1.5 rounded-full bg-[#F5F5F7] text-xs font-medium text-[#1D1D1F]">Kepatuhan K3</span>
+                    </div>
+                </div>
+
+                <div class="reveal bento-card-dark md:col-span-5 bg-[#000000] text-white rounded-[28px] p-8 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-[11px] font-semibold text-[#F5B800] uppercase mb-4">Jangkauan Nasional</span>
+                        <h3 class="text-2xl sm:text-3xl font-bold tracking-tight">Medan Perkotaan hingga Pegunungan Ekstrem</h3>
+                        <p class="mt-3 text-sm text-[#86868B] leading-relaxed">
+                            Berpengalaman menangani proyek infrastruktur strategis di ketinggian 1.200+ mdpl, jalur lintas provinsi, jembatan, bendungan, hingga kawasan IKN.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-white/15 flex items-center justify-between text-xs text-white/80">
+                        <span>Sulawesi Selatan</span>
+                        <span>Kalimantan Timur (IKN)</span>
+                        <span>Papua</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE DAY / NIGHT RETROREFLECTIVITY SHOWCASE -->
+    <section id="teknologi" class="bg-[#000000] text-white py-24 sm:py-32 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal max-w-3xl">
+                <span class="text-[#F5B800] font-semibold text-sm tracking-wide uppercase">Teknologi Retroreflektif</span>
+                <h2 class="mt-3 text-4xl sm:text-6xl font-bold tracking-tightest leading-[1.06]">
+                    Terlihat jelas.<br>Bahkan saat hujan malam.
+                </h2>
+                <p class="mt-5 text-base sm:text-xl text-[#86868B] leading-relaxed">
+                    Perpaduan <span class="text-white font-medium">SWARCO SolidPlus 30</span> dan <span class="text-white font-medium">Quality Glass Beads</span> mengembalikan sinar lampu utama kendaraan langsung ke mata pengemudi dalam kondisi gelap maupun cuaca buruk.
+                </p>
+            </div>
+
+            <!-- Mode Toggle Pills & Interactive Comparison Stage -->
+            <div class="reveal mt-12">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                    <div class="inline-flex p-1 rounded-full bg-[#161618] border border-white/10">
+                        <button id="btnModeSplit" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white text-black transition-all">
+                            Geser Perbandingan
+                        </button>
+                        <button id="btnModeDay" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-white/70 hover:text-white transition-all">
+                            Siang Hari
+                        </button>
+                        <button id="btnModeNight" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-white/70 hover:text-white transition-all">
+                            Malam + Hujan
+                        </button>
+                    </div>
+                    <p class="text-xs text-[#86868B]">Geser tuas di tengah layar untuk membandingkan</p>
+                </div>
+
+                <!-- Interactive Before/After Retroreflectivity Viewer -->
+                <div id="compareContainer" class="relative w-full h-[360px] sm:h-[480px] rounded-[28px] overflow-hidden select-none border border-white/15 shadow-2xl">
+                    <!-- LAYER 1: NIGHT + RAIN -->
+                    <div id="nightLayer" class="absolute inset-0 bg-[#07090E] flex flex-col justify-between p-6 sm:p-10" style="clip-path: inset(0 0 0 50%);">
+                        <svg class="absolute inset-0 w-full h-full object-cover" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+                            <defs>
+                                <radialGradient id="headlightBeam" cx="50%" cy="85%" r="65%">
+                                    <stop offset="0%" stop-color="#2563EB" stop-opacity="0.34"/>
+                                    <stop offset="45%" stop-color="#1D4ED8" stop-opacity="0.12"/>
+                                    <stop offset="100%" stop-color="#07090E" stop-opacity="0"/>
+                                </radialGradient>
+                                <linearGradient id="asphaltNight" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#090B10"/>
+                                    <stop offset="100%" stop-color="#131722"/>
+                                </linearGradient>
+                                <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+                                    <feGaussianBlur stdDeviation="6" result="blur"/>
+                                    <feMerge>
+                                        <feMergeNode in="blur"/>
+                                        <feMergeNode in="SourceGraphic"/>
+                                    </feMerge>
+                                </filter>
+                            </defs>
+                            <rect width="1200" height="600" fill="url(#asphaltNight)"/>
+                            <polygon points="350,600 850,600 1050,120 150,120" fill="url(#headlightBeam)"/>
+                            <polygon points="180,600 212,600 465,140 457,140" fill="#FFFFFF" filter="url(#neonGlow)"/>
+                            <polygon points="988,600 1020,600 743,140 735,140" fill="#FFFFFF" filter="url(#neonGlow)"/>
+                            <polygon points="588,580 612,580 607,470 593,470" fill="#F5B800" filter="url(#neonGlow)"/>
+                            <polygon points="594,410 606,410 604,330 596,330" fill="#F5B800" filter="url(#neonGlow)"/>
+                            <polygon points="597,285 603,285 602,225 598,225" fill="#F5B800" filter="url(#neonGlow)"/>
+                            <g stroke="#93C5FD" stroke-opacity="0.22" stroke-width="1.2">
+                                <line x1="220" y1="80" x2="205" y2="140"/>
+                                <line x1="410" y1="190" x2="395" y2="250"/>
+                                <line x1="780" y1="110" x2="765" y2="170"/>
+                                <line x1="940" y1="240" x2="925" y2="300"/>
+                                <line x1="310" y1="360" x2="295" y2="420"/>
+                                <line x1="860" y1="400" x2="845" y2="460"/>
+                            </g>
+                        </svg>
+
+                        <div id="nightBadge" class="relative z-10 flex justify-end transition-opacity duration-150">
+                            <span class="px-3.5 py-1.5 rounded-full bg-[#1D4ED8]/90 backdrop-blur-md text-xs font-semibold text-white shadow-lg">
+                                Malam + Hujan (SWARCO SolidPlus 30)
+                            </span>
+                        </div>
+                        <div id="nightCard" class="relative z-10 max-w-xs ml-auto text-right bg-black/60 backdrop-blur-md p-4 rounded-2xl border border-white/10 pointer-events-none transition-opacity duration-150">
+                            <p class="text-xs sm:text-sm text-white font-medium">Pantulan Optik Maksimal</p>
+                            <p class="text-xs text-gray-300 mt-1">Gradasi glass beads 180–850 μm menembus kegelapan dan cuaca hujan agar marka tetap terbaca jelas.</p>
+                        </div>
+                    </div>
+
+                    <!-- LAYER 2: DAYTIME -->
+                    <div id="dayLayer" class="absolute inset-0 bg-[#E5E7EB] overflow-hidden" style="clip-path: inset(0 50% 0 0);">
+                        <svg class="absolute inset-0 w-full h-full object-cover" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+                            <defs>
+                                <linearGradient id="asphaltDay" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#6B7280"/>
+                                    <stop offset="100%" stop-color="#374151"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="1200" height="140" fill="#DBEAFE"/>
+                            <rect y="140" width="1200" height="460" fill="url(#asphaltDay)"/>
+                            <polygon points="180,600 212,600 465,140 457,140" fill="#FFFFFF"/>
+                            <polygon points="988,600 1020,600 743,140 735,140" fill="#FFFFFF"/>
+                            <polygon points="588,580 612,580 607,470 593,470" fill="#F5B800"/>
+                            <polygon points="594,410 606,410 604,330 596,330" fill="#F5B800"/>
+                            <polygon points="597,285 603,285 602,225 598,225" fill="#F5B800"/>
+                        </svg>
+
+                        <div class="relative z-10 p-6 sm:p-10 flex flex-col justify-between h-full">
+                            <div id="dayBadge" class="transition-opacity duration-150">
+                                <span class="px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-xs font-semibold text-[#1D1D1F] shadow">
+                                    Siang Hari (Cat Thermoplastic 9Line)
+                                </span>
+                            </div>
+                            <div id="dayCard" class="max-w-xs bg-white/90 backdrop-blur-md p-4 rounded-2xl border border-black/5 shadow-sm pointer-events-none transition-opacity duration-150">
+                                <p class="text-xs sm:text-sm text-[#1D1D1F] font-semibold">Kontras Warna Tajam</p>
+                                <p class="text-xs text-[#4B5563] mt-1">Varian White &amp; Yellow berstandar AASHTO M249 memastikan visibilitas tinggi di bawah terik matahari tropis.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- VERTICAL DIVIDER LINE & HANDLE -->
+                    <div id="sliderDivider" class="absolute top-0 bottom-0 w-0.5 bg-white shadow-[0_0_15px_rgba(255,255,255,0.9)] pointer-events-none z-30" style="left: 50%;">
+                        <div class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white text-[#1D1D1F] shadow-xl flex items-center justify-center border-2 border-[#FF7900]">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 9l-4 3 4 3m8-6l4 3-4 3"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <input type="range" id="compareSlider" min="0" max="100" value="50" aria-label="Geser perbandingan siang dan malam" class="apple-slider absolute inset-0 w-full h-full opacity-0 z-20">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PERALATAN & TEKNOLOGI -->
+    <section id="peralatan" class="py-24 sm:py-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="reveal text-center max-w-3xl mx-auto mb-16">
+            <span class="text-[#C45100] font-semibold text-sm tracking-wide uppercase">Peralatan &amp; Mesin</span>
+            <h2 class="mt-3 text-4xl sm:text-6xl font-bold tracking-tightest text-[#1D1D1F] leading-[1.06]">
+                Armada mesin berstandar industri.
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Alat 1: Preheater -->
+            <div class="reveal bento-card bg-[#F5F5F7] rounded-[28px] p-8 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-white shadow-sm flex items-center justify-center text-[#1D1D1F] mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/></svg>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-[#1D1D1F]">Mesin Preheater Marka Jalan</h3>
+                    <p class="mt-3 text-sm text-[#86868B] leading-relaxed">
+                        Alat pemanas cat thermoplastic berkecepatan tinggi dengan distribusi panas merata. Sangat ideal untuk mendukung proyek pengecatan jalan berskala besar.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-black/5 text-xs font-semibold text-[#1D1D1F]">
+                    Kapasitas Pemanasan 180°C – 200°C
+                </div>
+            </div>
+
+            <!-- Alat 2: Mesin Aplikator -->
+            <div class="reveal bento-card bg-[#F5F5F7] rounded-[28px] p-8 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-white shadow-sm flex items-center justify-center text-[#C45100] mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-[#1D1D1F]">Mesin Aplikator Thermoplastic</h3>
+                    <p class="mt-3 text-sm text-[#86868B] leading-relaxed">
+                        Mesin utama aplikasi marka dari cat cair panas yang menghasilkan garis presisi, ketebalan konsisten, dan daya rekat superior pada permukaan aspal maupun beton.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-black/5 text-xs font-semibold text-[#1D1D1F]">
+                    Integrasi Dispenser Glass Beads Otomatis
+                </div>
+            </div>
+
+            <!-- Alat 3: Sepatu Marka -->
+            <div class="reveal bento-card bg-[#F5F5F7] rounded-[28px] p-8 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-white shadow-sm flex items-center justify-center text-[#F5B800] mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h7"/></svg>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-[#1D1D1F]">Sepatu Marka (Presisi 2–3 mm)</h3>
+                    <p class="mt-3 text-sm text-[#86868B] leading-relaxed">
+                        Komponen pengontrol ketebalan dan lebar garis marka agar selalu akurat memenuhi spesifikasi teknis yang disyaratkan regulasi lalu lintas.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-black/5 text-xs font-semibold text-[#1D1D1F]">
+                    Ketebalan Terkalibrasi: 2.0 – 3.0 mm
+                </div>
+            </div>
+
+            <!-- Alat 4: Featured Scarifying Machine TG-SM200 -->
+            <div class="reveal bento-card-dark md:col-span-2 lg:col-span-3 bg-[#000000] text-white rounded-[32px] p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6">
+                    <span class="inline-block px-3 py-1 rounded-full bg-[#F5B800]/20 text-[#F5B800] border border-[#F5B800]/30 text-xs font-semibold uppercase mb-4">
+                        Mesin Penghapus Marka
+                    </span>
+                    <h3 class="text-3xl sm:text-4xl font-bold tracking-tight">Scarifying Machine TG-SM200</h3>
+                    <p class="mt-4 text-sm sm:text-base text-[#86868B] leading-relaxed">
+                        Menghapus marka lama yang pudar atau tidak sesuai tanpa merusak pori-pori aspal di bawahnya. Menghasilkan permukaan rata dan halus agar pengecatan ulang lebih rapi dan hemat material.
+                    </p>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-4">
+                    <div class="p-4 rounded-2xl bg-[#141416] border border-white/10">
+                        <span class="text-[11px] text-[#86868B] block">Model</span>
+                        <span class="text-sm sm:text-base font-bold text-white mt-0.5 block">TG-SM200</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-[#141416] border border-white/10">
+                        <span class="text-[11px] text-[#86868B] block">Daya Mesin</span>
+                        <span class="text-sm sm:text-base font-bold text-[#F5B800] mt-0.5 block">4.1 kW / 6.5 HP</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-[#141416] border border-white/10">
+                        <span class="text-[11px] text-[#86868B] block">Lebar Kerja</span>
+                        <span class="text-sm sm:text-base font-bold text-white mt-0.5 block">20 cm (8 in)</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-[#141416] border border-white/10">
+                        <span class="text-[11px] text-[#86868B] block">Kedalaman</span>
+                        <span class="text-sm sm:text-base font-bold text-white mt-0.5 block">0–3 mm Adj.</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-[#141416] border border-white/10">
+                        <span class="text-[11px] text-[#86868B] block">Berat Unit</span>
+                        <span class="text-sm sm:text-base font-bold text-white mt-0.5 block">64 kg</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-[#141416] border border-white/10">
+                        <span class="text-[11px] text-[#86868B] block">Dimensi</span>
+                        <span class="text-xs sm:text-sm font-bold text-white mt-1 block">104×44×97 cm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. MATERIAL LINEUP COMPARISON -->
+    <section id="material" class="py-24 sm:py-32 bg-[#F5F5F7] px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal text-center max-w-3xl mx-auto mb-16">
+                <span class="text-[#C45100] font-semibold text-sm tracking-wide uppercase">Material Marka Jalan</span>
+                <h2 class="mt-3 text-4xl sm:text-6xl font-bold tracking-tightest text-[#1D1D1F] leading-[1.06]">
+                    Kombinasi formula standar internasional.
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Material 1: Cat Thermoplastic 9Line -->
+                <div class="reveal rounded-[32px] bg-white p-8 sm:p-10 flex flex-col justify-between shadow-sm border border-black/5">
+                    <div>
+                        <div class="h-32 rounded-2xl bg-gradient-to-br from-[#1D1D1F] to-[#3A3A3C] p-6 flex flex-col justify-between mb-8">
+                            <span class="text-[11px] font-semibold uppercase tracking-widest text-[#F5B800]">Standar AASHTO M249</span>
+                            <div class="flex gap-2">
+                                <div class="w-1/2 h-3 bg-white rounded-full"></div>
+                                <div class="w-1/2 h-3 bg-[#F5B800] rounded-full"></div>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#1D1D1F]">Cat Thermoplastic 9Line</h3>
+                        <p class="mt-2 text-sm text-[#86868B]">Cat marka jalan termoplastik mutu tinggi produksi PT. Sembilan Sinar Gemilang.</p>
+                        <div class="mt-8 space-y-4 border-t border-black/10 pt-6 text-sm">
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Varian Warna</span>
+                                <span class="font-semibold text-[#1D1D1F]">White &amp; Yellow</span>
+                            </div>
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Suhu Aplikasi</span>
+                                <span class="font-semibold text-[#1D1D1F]">180°C – 200°C</span>
+                            </div>
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Kemasan Standar</span>
+                                <span class="font-semibold text-[#1D1D1F]">Sak 25 kg</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-black/10">
+                        <button onclick="selectMaterial('Cat Thermoplastic 9Line')" class="w-full py-3 rounded-full bg-[#1D1D1F] hover:bg-[#FF7900] text-white text-sm font-medium transition-colors">
+                            Tanya Harga 9Line
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Material 2: SWARCO SolidPlus 30 -->
+                <div class="reveal rounded-[32px] bg-[#000000] text-white p-8 sm:p-10 flex flex-col justify-between shadow-2xl ring-1 ring-white/10">
+                    <div>
+                        <div class="h-32 rounded-2xl bg-gradient-to-br from-[#FF7900]/40 to-[#F5B800]/20 border border-white/10 p-6 flex flex-col justify-between mb-8">
+                            <span class="text-[11px] font-semibold uppercase tracking-widest text-[#F5B800]">Premium | Made in Austria</span>
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-3 h-3 rounded-full bg-white/90 shadow-[0_0_10px_#fff]"></span>
+                                <span class="w-4 h-4 rounded-full bg-[#F5B800]/90 shadow-[0_0_12px_#F5B800]"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-white/80"></span>
+                                <span class="w-3.5 h-3.5 rounded-full bg-white/95 shadow-[0_0_10px_#fff]"></span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-bold tracking-tight">SWARCO SolidPlus 30</h3>
+                        <p class="mt-2 text-sm text-[#86868B]">Glass beads premium berdaya retroreflektif sangat tinggi untuk keselamatan malam hari maksimal.</p>
+                        <div class="mt-8 space-y-4 border-t border-white/10 pt-6 text-sm">
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Ukuran Gradasi</span>
+                                <span class="font-semibold text-white">180 – 850 μm (AASHTO M247)</span>
+                            </div>
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Asal Produksi</span>
+                                <span class="font-semibold text-[#F5B800]">Made in Austria</span>
+                            </div>
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Kemasan</span>
+                                <span class="font-semibold text-white">Net 25 kg</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-white/10">
+                        <button onclick="selectMaterial('SWARCO SolidPlus 30')" class="w-full py-3 rounded-full bg-[#FF7900] hover:bg-[#E66B00] text-[#1D1D1F] text-sm font-medium transition-colors">
+                            Pilih SWARCO SolidPlus 30
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Material 3: Quality Glass Beads -->
+                <div class="reveal rounded-[32px] bg-white p-8 sm:p-10 flex flex-col justify-between shadow-sm border border-black/5">
+                    <div>
+                        <div class="h-32 rounded-2xl bg-gradient-to-br from-[#FFF6CC] to-[#FFFBE6] border border-[#F5B800]/40 p-6 flex flex-col justify-between mb-8">
+                            <span class="text-[11px] font-semibold uppercase tracking-widest text-[#806000]">Refleksi Malam &amp; Hujan</span>
+                            <div class="h-3 w-full bg-[#F5B800] rounded-full opacity-90"></div>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#1D1D1F]">Quality Glass Beads</h3>
+                        <p class="mt-2 text-sm text-[#86868B]">Butiran kaca berkualitas untuk memantulkan cahaya kembali ke pengemudi dalam kondisi gelap atau cuaca buruk.</p>
+                        <div class="mt-8 space-y-4 border-t border-black/10 pt-6 text-sm">
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Tipe Aplikasi</span>
+                                <span class="font-semibold text-[#1D1D1F]">Marka Putih &amp; Marka Kuning</span>
+                            </div>
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Fungsi Utama</span>
+                                <span class="font-semibold text-[#1D1D1F]">Retrorefleksi Lampu Kendaraan</span>
+                            </div>
+                            <div>
+                                <span class="text-xs text-[#86868B] block">Kemasan</span>
+                                <span class="font-semibold text-[#1D1D1F]">Sak 25 kg</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-black/10">
+                        <button onclick="selectMaterial('Quality Glass Beads')" class="w-full py-3 rounded-full bg-[#1D1D1F] hover:bg-[#FF7900] text-white text-sm font-medium transition-colors">
+                            Tanya Quality Glass Beads
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. PORTFOLIO PHOTO GALLERY -->
+    <section id="portofolio" class="py-24 sm:py-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-8 rounded-[28px] border border-black/5 bg-gradient-to-br from-[#F5F5F7] via-white to-[#FFFBE6] p-5 sm:p-8 shadow-sm">
+            <div>
+                <p class="mb-3 inline-flex items-center rounded-full bg-white/80 px-3 py-1.5 text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#8A6500] shadow-sm">
+                    GALERI PROYEK SCR
+                </p>
+                <h2 class="portfolio-heading text-[1.65rem] sm:text-3xl lg:text-4xl font-extrabold leading-tight tracking-tightest text-[#1D1D1F]">
+                    PORTOFOLIO PEKERJAAN <span class="text-[#C45100]">MARKA JALAN</span>
+                </h2>
+            </div>
+            <div class="flex shrink-0 gap-2 self-end sm:self-auto">
+                <button id="portfolioPrev" type="button" aria-label="Foto sebelumnya" class="w-11 h-11 rounded-full border border-black/10 bg-white/80 flex items-center justify-center shadow-sm hover:bg-white hover:shadow-md transition-all">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button id="portfolioNext" type="button" aria-label="Foto berikutnya" class="w-11 h-11 rounded-full border border-black/10 bg-white/80 flex items-center justify-center shadow-sm hover:bg-white hover:shadow-md transition-all">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="portfolioGrid" class="reveal flex gap-5 overflow-x-auto snap-x snap-mandatory pb-5" aria-label="Foto proyek portofolio"></div>
+    </section>
+
+    <!-- 8. LEGALITAS & PROFIL PERUSAHAAN -->
+    <section id="legalitas" class="py-24 sm:py-32 bg-[#F5F5F7] px-4 sm:px-6 lg:px-8 border-t border-black/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal max-w-3xl mb-12">
+                <span class="text-[#C45100] font-semibold text-sm tracking-wide uppercase">Legalitas &amp; Administrasi</span>
+                <h2 class="mt-3 text-4xl sm:text-5xl font-bold tracking-tightest text-[#1D1D1F]">
+                    Terdaftar resmi. Terpercaya sejak 1993.
+                </h2>
+            </div>
+
+            <div class="reveal bg-white rounded-[32px] p-6 sm:p-10 shadow-sm border border-black/5">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 divide-y md:divide-y-0 divide-gray-100">
+                    <div class="py-3 border-b border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-[#86868B] block">Nama Badan Usaha</span>
+                        <span class="text-base font-bold text-[#1D1D1F] mt-1 block">CV. SEMBILAN CIPTA RAYA</span>
+                    </div>
+                    <div class="py-3 border-b border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-[#86868B] block">Direksi / Pengurus</span>
+                        <span class="text-sm sm:text-base font-medium text-[#1D1D1F] mt-1 block">Irwan Irwin Idris (Direktur)<br>Imam Tjahjadi Idris (Wakil Direktur)</span>
+                    </div>
+                    <div class="py-3 border-b border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-[#86868B] block">Alamat Kantor Pusat</span>
+                        <span class="text-sm sm:text-base font-medium text-[#1D1D1F] mt-1 block">Jl. Batu Putih No. 45/53, Kel. Maricaya, Kec. Makassar, Kota Makassar, Sulawesi Selatan 90142</span>
+                    </div>
+                    <div class="py-3 border-b border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-[#86868B] block">Nomor Induk Berusaha (NIB)</span>
+                        <span class="text-sm sm:text-base font-semibold text-[#1D1D1F] mt-1 block">9120400731974</span>
+                        <span class="text-xs text-[#86868B]">KBLI 42101 (Konstruksi Bangunan Sipil Jalan) &amp; 41016 (Konstruksi Gedung Pendidikan)</span>
+                    </div>
+                    <div class="py-3 border-b border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-[#86868B] block">Akta Pendirian</span>
+                        <span class="text-sm sm:text-base font-medium text-[#1D1D1F] mt-1 block">No. 27, Tanggal 29 November 1993</span>
+                        <span class="text-xs text-[#86868B]">Notaris Ny. Erna Anggraini Hutabarat, SH.</span>
+                    </div>
+                    <div class="py-3 border-b border-gray-100">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-[#86868B] block">Akta Perubahan Terakhir</span>
+                        <span class="text-sm sm:text-base font-medium text-[#1D1D1F] mt-1 block">No. 01, Tanggal 11 Juli 2019</span>
+                        <span class="text-xs text-[#86868B]">Notaris Sefti D.A.M Fernandez, S.H., M.Kn. | AHU-0036488-AH.01.15 Tahun 2019</span>
+                    </div>
+                    <div class="py-3">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-[#86868B] block">NPWP Perusahaan</span>
+                        <span class="text-sm sm:text-base font-semibold text-[#1D1D1F] mt-1 block">01.715.311.5-805.000</span>
+                    </div>
+                    <div class="py-3">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-[#86868B] block">Kontak Resmi</span>
+                        <span class="text-sm sm:text-base font-medium text-[#1D1D1F] mt-1 block">087854801517 / 081241004300 | scr.roadmarkings@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. KALKULATOR ESTIMASI & KONTAK -->
+    <section id="kalkulator" class="py-24 sm:py-32 bg-white px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal max-w-3xl mb-14">
+                <span class="text-[#C45100] font-semibold text-sm tracking-wide uppercase">Perencanaan Proyek</span>
+                <h2 class="mt-3 text-4xl sm:text-5xl font-bold tracking-tightest text-[#1D1D1F]">
+                    Hitung kebutuhan material. Hubungi tim kami.
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Kalkulator -->
+                <div class="reveal lg:col-span-5 bg-[#F5F5F7] rounded-[32px] p-8 sm:p-10">
+                    <h3 class="text-xl sm:text-2xl font-bold text-[#1D1D1F]">Kalkulator Estimasi Marka</h3>
+                    <p class="text-sm text-[#86868B] mt-1">Estimasi kebutuhan cat Thermoplastic 9Line (sak 25 kg) dan Glass Beads.</p>
+
+                    <div class="mt-8 space-y-6">
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="font-medium text-[#1D1D1F]">Panjang Total Garis Marka</span>
+                                <span id="lengthVal" class="font-bold text-[#C45100]">2.000 meter</span>
+                            </div>
+                            <input type="range" id="calcLength" min="100" max="20000" step="100" value="2000" class="w-full accent-[#FF7900] cursor-pointer">
+                            <div class="flex justify-between text-[11px] text-[#86868B] mt-1">
+                                <span>100 m</span>
+                                <span>10.000 m</span>
+                                <span>20.000 m</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-[#86868B] mb-2">Lebar Garis Standar</label>
+                            <div class="grid grid-cols-3 gap-3">
+                                <button type="button" data-width="0.12" class="width-btn py-2.5 rounded-xl bg-white text-xs sm:text-sm font-semibold text-[#1D1D1F]">12 cm (Lokal)</button>
+                                <button type="button" data-width="0.15" class="width-btn py-2.5 rounded-xl bg-[#1D1D1F] text-xs sm:text-sm font-semibold text-white">15 cm (Lintas)</button>
+                                <button type="button" data-width="0.30" class="width-btn py-2.5 rounded-xl bg-white text-xs sm:text-sm font-semibold text-[#1D1D1F]">30 cm (Zebra)</button>
+                            </div>
+                        </div>
+
+                        <div class="p-6 rounded-2xl bg-[#000000] text-white grid grid-cols-3 gap-4">
+                            <div>
+                                <span class="text-[11px] text-[#86868B] block">Luas Area</span>
+                                <span id="resArea" class="text-lg sm:text-xl font-bold mt-0.5 block">300 m²</span>
+                            </div>
+                            <div>
+                                <span class="text-[11px] text-[#86868B] block">Cat 9Line</span>
+                                <span id="resPaint" class="text-lg sm:text-xl font-bold text-[#F5B800] mt-0.5 block">72 sak</span>
+                                <span id="resPaintKg" class="text-[10px] text-gray-400">1.800 kg</span>
+                            </div>
+                            <div>
+                                <span class="text-[11px] text-[#86868B] block">Glass Beads</span>
+                                <span id="resBeads" class="text-lg sm:text-xl font-bold text-[#F5B800] mt-0.5 block">120 kg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WhatsApp Konsultasi & Lokasi Kantor -->
+                <div id="hubungi" class="reveal lg:col-span-7 rounded-[32px] bg-gradient-to-br from-[#F5F5F7] via-white to-[#EAF7EF] p-6 sm:p-8 shadow-sm">
+                    <h3 class="text-xl sm:text-2xl font-bold text-[#1D1D1F]">Konsultasi langsung via WhatsApp</h3>
+                    <p class="mt-2 text-sm text-[#68686D]">Hubungi tim SCR untuk informasi layanan, estimasi, dan penawaran proyek.</p>
+
+                    <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <a href="https://wa.me/6287854801517?text=Halo%20CV.%20Sembilan%20Cipta%20Raya%2C%20saya%20ingin%20konsultasi%20pekerjaan%20marka%20jalan."
+                               target="_blank" rel="noopener noreferrer"
+                               class="flex items-center gap-3 rounded-2xl bg-[#128C4A] p-4 text-white shadow-md transition hover:bg-[#0F773F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#128C4A]">
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/15 text-sm font-bold">WA</span>
+                                <span>
+                                    <span class="block text-xs font-medium text-white/80">WhatsApp utama</span>
+                                    <span class="mt-0.5 block text-base font-bold">0878 5480 1517</span>
+                                </span>
+                                <svg class="ml-auto h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                            </a>
+                            <a href="https://wa.me/6281241004300?text=Halo%20CV.%20Sembilan%20Cipta%20Raya%2C%20saya%20ingin%20konsultasi%20pekerjaan%20marka%20jalan."
+                               target="_blank" rel="noopener noreferrer"
+                               class="flex items-center gap-3 rounded-2xl border border-black/10 bg-white p-4 text-[#1D1D1F] transition hover:border-[#128C4A] hover:shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#128C4A]">
+                                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#E8F5EC] text-sm font-bold text-[#128C4A]">WA</span>
+                                <span>
+                                    <span class="block text-xs font-medium text-[#86868B]">WhatsApp alternatif</span>
+                                    <span class="mt-0.5 block text-base font-bold">0812 4100 4300</span>
+                                </span>
+                                <svg class="ml-auto h-5 w-5 shrink-0 text-[#86868B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                            </a>
+                            <div class="rounded-2xl bg-white/80 p-4 text-sm text-[#68686D]">
+                                <p class="font-semibold text-[#1D1D1F]">Agar konsultasi lebih cepat, siapkan:</p>
+                                <ul class="mt-2 space-y-1">
+                                    <li>Jenis marka atau material yang dibutuhkan</li>
+                                    <li>Panjang area dan lebar marka</li>
+                                    <li>Lokasi proyek</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="flex min-w-0 flex-col rounded-2xl bg-white p-3 shadow-sm">
+                            <div class="px-2 pb-3">
+                                <h4 class="font-bold text-[#1D1D1F]">Lokasi kantor SCR</h4>
+                                <p class="mt-1 text-xs leading-relaxed text-[#68686D]">Jl. Batu Putih No. 45/53, Kel. Maricaya, Makassar, Sulawesi Selatan 90142</p>
+                            </div>
+                            <iframe
+                                title="Peta lokasi kantor CV. Sembilan Cipta Raya di Makassar"
+                                src="https://maps.google.com/maps?q=Jl.%20Batu%20Putih%20No.%2045%2F53%2C%20Maricaya%2C%20Makassar%2C%20Sulawesi%20Selatan&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                                class="h-52 w-full flex-1 rounded-xl border-0 sm:h-full sm:min-h-[280px]"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen>
+                            </iframe>
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Batu%20Putih%20No.%2045%2F53%2C%20Maricaya%2C%20Makassar%2C%20Sulawesi%20Selatan"
+                               target="_blank" rel="noopener noreferrer"
+                               class="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-[#1D1D1F] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#FF7900]">
+                                Buka petunjuk Google Maps
+                                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#000000] border-t border-white/10 py-14 px-4 sm:px-6 lg:px-8 text-xs text-white">
+        <div class="reveal max-w-7xl mx-auto">
+            <div class="pb-8 grid grid-cols-1 sm:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="font-bold text-white text-sm mb-2">CV. SEMBILAN CIPTA RAYA (SCR)</h4>
+                    <p class="leading-relaxed text-white/80">Jl. Batu Putih No. 45/53, Kel. Maricaya, Kec. Makassar, Kota Makassar, Sulawesi Selatan 90142</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-2">Telepon / WhatsApp</h4>
+                    <p class="text-white font-medium">087854801517</p>
+                    <p class="text-white font-medium">081241004300</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-2">Email Resmi</h4>
+                    <p class="text-white font-medium">scr.roadmarkings@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <span class="text-white/70">Hak Cipta © 2026 CV. Sembilan Cipta Raya. Seluruh hak cipta dilindungi.</span>
+                <span class="text-white font-medium">Makassar, Indonesia</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PORTFOLIO DETAIL MODAL -->
+    <div id="portfolioModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4" role="dialog" aria-modal="true" aria-label="Foto proyek">
+        <div class="w-full max-w-5xl relative">
+            <button id="closeModalBtn" aria-label="Tutup foto" class="absolute -top-3 -right-3 z-10 w-10 h-10 rounded-full bg-white hover:bg-gray-200 flex items-center justify-center text-[#1D1D1F] shadow-lg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            <div id="modalVisual" class="max-h-[90vh] rounded-2xl overflow-hidden"></div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT INTERACTIVITY -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            /* 1. Mobile Navigation */
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+            /* 2. Scroll Reveal */
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('active');
+                });
+            }, { threshold: 0.1 });
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            /* 3. Hero Interactive Night Highway Canvas */
+            const canvas = document.getElementById('highwayCanvas');
+            const container = document.getElementById('heroCanvasContainer');
+            const ctx = canvas.getContext('2d');
+            let width, height, pointerX = 0.5, pointerY = 0.55, roadOffset = 0;
+
+            function resizeCanvas() {
+                const rect = container.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                width = rect.width;
+                height = rect.height;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                ctx.scale(dpr, dpr);
+            }
+            window.addEventListener('resize', resizeCanvas);
+            resizeCanvas();
+
+            function updatePointer(clientX, clientY) {
+                const rect = container.getBoundingClientRect();
+                pointerX = Math.max(0.15, Math.min(0.85, (clientX - rect.left) / rect.width));
+                pointerY = Math.max(0.25, Math.min(0.85, (clientY - rect.top) / rect.height));
+            }
+            container.addEventListener('mousemove', (e) => updatePointer(e.clientX, e.clientY));
+            container.addEventListener('touchmove', (e) => {
+                if (e.touches.length > 0) updatePointer(e.touches[0].clientX, e.touches[0].clientY);
+            }, { passive: true });
+
+            function drawHighway() {
+                ctx.clearRect(0, 0, width, height);
+                const horizonY = height * 0.28;
+                const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY);
+                skyGrad.addColorStop(0, '#000000');
+                skyGrad.addColorStop(1, '#0F172A');
+                ctx.fillStyle = skyGrad;
+                ctx.fillRect(0, 0, width, horizonY);
+
+                const roadGrad = ctx.createLinearGradient(0, horizonY, 0, height);
+                roadGrad.addColorStop(0, '#090B10');
+                roadGrad.addColorStop(1, '#14171F');
+                ctx.fillStyle = roadGrad;
+                ctx.fillRect(0, horizonY, width, height - horizonY);
+
+                const vpX = width * (0.5 + (pointerX - 0.5) * 0.12);
+                const beamTargetX = width * pointerX;
+                const beamTargetY = height * pointerY;
+                const spotlight = ctx.createRadialGradient(beamTargetX, beamTargetY, 15, beamTargetX, beamTargetY, width * 0.42);
+                spotlight.addColorStop(0, 'rgba(255, 255, 255, 0.30)');
+                spotlight.addColorStop(0.5, 'rgba(255, 255, 255, 0.08)');
+                spotlight.addColorStop(1, 'rgba(0, 0, 0, 0)');
+                ctx.fillStyle = spotlight;
+                ctx.fillRect(0, horizonY, width, height - horizonY);
+
+                const roadBottomHalfWidth = width * 0.42;
+                const roadTopHalfWidth = width * 0.035;
+                function project(xNorm, z) {
+                    const p = Math.pow(z, 1.75);
+                    return {
+                        x: vpX + xNorm * (roadTopHalfWidth + p * (roadBottomHalfWidth - roadTopHalfWidth)),
+                        y: horizonY + p * (height - horizonY)
+                    };
+                }
+
+                // Left White Line
+                ctx.save();
+                ctx.shadowColor = 'rgba(255,255,255,0.8)';
+                ctx.shadowBlur = 16;
+                ctx.fillStyle = '#FFFFFF';
+                ctx.beginPath();
+                let a1 = project(-0.92, 0.02), a2 = project(-0.88, 0.02), a3 = project(-0.88, 1), a4 = project(-0.92, 1);
+                ctx.moveTo(a1.x, a1.y); ctx.lineTo(a2.x, a2.y); ctx.lineTo(a3.x, a3.y); ctx.lineTo(a4.x, a4.y);
+                ctx.closePath(); ctx.fill(); ctx.restore();
+
+                // Right White Line
+                ctx.save();
+                ctx.shadowColor = 'rgba(255,255,255,0.8)';
+                ctx.shadowBlur = 16;
+                ctx.fillStyle = '#FFFFFF';
+                ctx.beginPath();
+                let b1 = project(0.88, 0.02), b2 = project(0.92, 0.02), b3 = project(0.92, 1), b4 = project(0.88, 1);
+                ctx.moveTo(b1.x, b1.y); ctx.lineTo(b2.x, b2.y); ctx.lineTo(b3.x, b3.y); ctx.lineTo(b4.x, b4.y);
+                ctx.closePath(); ctx.fill(); ctx.restore();
+
+                // Center Dashed Lines
+                roadOffset = (roadOffset + 0.0045) % 0.2;
+                for (let zStart = roadOffset; zStart < 1.0; zStart += 0.2) {
+                    const zEnd = Math.min(1.0, zStart + 0.095);
+                    if (zEnd <= 0.03) continue;
+                    let c1 = project(-0.022, zStart), c2 = project(0.022, zStart), c3 = project(0.022, zEnd), c4 = project(-0.022, zEnd);
+                    ctx.save();
+                    ctx.shadowColor = 'rgba(245,184,0,0.85)';
+                    ctx.shadowBlur = 14;
+                    ctx.fillStyle = '#F5B800';
+                    ctx.beginPath();
+                    ctx.moveTo(c1.x, c1.y); ctx.lineTo(c2.x, c2.y); ctx.lineTo(c3.x, c3.y); ctx.lineTo(c4.x, c4.y);
+                    ctx.closePath(); ctx.fill(); ctx.restore();
+                }
+                requestAnimationFrame(drawHighway);
+            }
+            drawHighway();
+
+            /* 4. Day / Night Retroreflectivity Slider */
+            const compareSlider = document.getElementById('compareSlider');
+            const nightLayer = document.getElementById('nightLayer');
+            const dayLayer = document.getElementById('dayLayer');
+            const sliderDivider = document.getElementById('sliderDivider');
+            const dayBadge = document.getElementById('dayBadge');
+            const dayCard = document.getElementById('dayCard');
+            const nightBadge = document.getElementById('nightBadge');
+            const nightCard = document.getElementById('nightCard');
+            const btnModeSplit = document.getElementById('btnModeSplit');
+            const btnModeDay = document.getElementById('btnModeDay');
+            const btnModeNight = document.getElementById('btnModeNight');
+
+            function setComparison(val) {
+                const c = Math.max(0, Math.min(100, val));
+                compareSlider.value = c;
+                dayLayer.style.clipPath = `inset(0 ${100 - c}% 0 0)`;
+                nightLayer.style.clipPath = `inset(0 0 0 ${c}%)`;
+                sliderDivider.style.left = `clamp(22px, ${c}%, calc(100% - 22px))`;
+                const dayOpacity = Math.max(0, Math.min(1, c / 15));
+                const nightOpacity = Math.max(0, Math.min(1, (100 - c) / 15));
+                [dayBadge, dayCard].forEach(el => el.style.opacity = dayOpacity);
+                [nightBadge, nightCard].forEach(el => el.style.opacity = nightOpacity);
+            }
+            function highlightBtn(active) {
+                [btnModeSplit, btnModeDay, btnModeNight].forEach(b => {
+                    b.classList.remove('bg-white', 'bg-[#1D4ED8]', 'text-black', 'text-white');
+                    b.classList.add('text-white/70');
+                });
+                if (active === btnModeNight) {
+                    active.classList.add('bg-[#1D4ED8]', 'text-white');
+                } else {
+                    active.classList.add('bg-white', 'text-black');
+                }
+                active.classList.remove('text-white/70');
+            }
+            compareSlider.addEventListener('input', (e) => { setComparison(e.target.value); highlightBtn(btnModeSplit); });
+            btnModeSplit.addEventListener('click', () => { setComparison(50); highlightBtn(btnModeSplit); });
+            btnModeDay.addEventListener('click', () => { setComparison(100); highlightBtn(btnModeDay); });
+            btnModeNight.addEventListener('click', () => { setComparison(0); highlightBtn(btnModeNight); });
+            setComparison(compareSlider.value);
+
+            /* 5. Portfolio Data, Filter & Modal */
+            const portfolioData = [
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.06.jpeg', alt: 'Foto proyek SCR 1' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.07 (1).jpeg', alt: 'Foto proyek SCR 2' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.07.jpeg', alt: 'Foto proyek SCR 3' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.01 (1).jpeg', alt: 'Foto proyek SCR 4' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.01.jpeg', alt: 'Foto proyek SCR 5' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.02 (1).jpeg', alt: 'Foto proyek SCR 6' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.02 (2).jpeg', alt: 'Foto proyek SCR 7' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.02.jpeg', alt: 'Foto proyek SCR 8' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.03 (1).jpeg', alt: 'Foto proyek SCR 9' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.03 (2).jpeg', alt: 'Foto proyek SCR 10' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.03.jpeg', alt: 'Foto proyek SCR 11' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.04 (1).jpeg', alt: 'Foto proyek SCR 12' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.04 (2).jpeg', alt: 'Foto proyek SCR 13' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.04.jpeg', alt: 'Foto proyek SCR 14' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.05 (1).jpeg', alt: 'Foto proyek SCR 15' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.05 (2).jpeg', alt: 'Foto proyek SCR 16' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.05 (3).jpeg', alt: 'Foto proyek SCR 17' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.05.jpeg', alt: 'Foto proyek SCR 18' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.06 (1).jpeg', alt: 'Foto proyek SCR 19' },
+                { image: 'assets/portfolio/WhatsApp Image 2026-12-30 at 12.31.06 (2).jpeg', alt: 'Foto proyek SCR 20' }
+            ];
+
+            const portfolioGrid = document.getElementById('portfolioGrid');
+            const modal = document.getElementById('portfolioModal');
+            const closeModalBtn = document.getElementById('closeModalBtn');
+            const portfolioPrev = document.getElementById('portfolioPrev');
+            const portfolioNext = document.getElementById('portfolioNext');
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+            let portfolioAutoplay;
+
+            function renderPortfolio() {
+                portfolioGrid.innerHTML = portfolioData.map((item, index) => `
+                    <button type="button" class="portfolio-card group relative block aspect-[4/3] cursor-pointer overflow-hidden rounded-[24px] bg-[#F5F5F7] shadow-sm transition-shadow duration-300 hover:shadow-xl" onclick="openPortfolioModal(${index})" aria-label="Buka foto proyek ${index + 1}">
+                        <img src="${item.image}" alt="${item.alt}" loading="lazy" class="w-full h-full object-cover" />
+                    </button>
+                `).join('');
+                portfolioGrid.scrollLeft = 0;
+                startPortfolioAutoplay();
+            }
+            renderPortfolio();
+
+            function movePortfolio(direction) {
+                const card = portfolioGrid.querySelector('.portfolio-card');
+                if (!card) return;
+                const gap = parseFloat(getComputedStyle(portfolioGrid).columnGap) || 0;
+                portfolioGrid.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: prefersReducedMotion.matches ? 'auto' : 'smooth' });
+            }
+
+            function startPortfolioAutoplay() {
+                window.clearInterval(portfolioAutoplay);
+                if (prefersReducedMotion.matches || portfolioGrid.children.length < 2) return;
+                portfolioAutoplay = window.setInterval(() => {
+                    if (document.hidden || portfolioGrid.matches(':hover') || portfolioGrid.contains(document.activeElement) || modal.classList.contains('flex')) return;
+                    const atEnd = portfolioGrid.scrollLeft + portfolioGrid.clientWidth >= portfolioGrid.scrollWidth - 8;
+                    if (atEnd) portfolioGrid.scrollTo({ left: 0, behavior: 'smooth' });
+                    else movePortfolio(1);
+                }, 5000);
+            }
+
+            portfolioPrev.addEventListener('click', () => movePortfolio(-1));
+            portfolioNext.addEventListener('click', () => movePortfolio(1));
+            prefersReducedMotion.addEventListener('change', startPortfolioAutoplay);
+
+            window.openPortfolioModal = function(index) {
+                const item = portfolioData[index];
+                document.getElementById('modalVisual').innerHTML = `<img src="${item.image}" alt="${item.alt}" class="max-h-[90vh] w-full object-contain" />`;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            };
+            function closePortfolioModal() {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+            closeModalBtn.addEventListener('click', closePortfolioModal);
+            modal.addEventListener('click', (e) => { if (e.target === modal) closePortfolioModal(); });
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.classList.contains('flex')) closePortfolioModal(); });
+
+            /* 6. Estimator Calculator */
+            const calcLength = document.getElementById('calcLength');
+            const lengthVal = document.getElementById('lengthVal');
+            const widthBtns = document.querySelectorAll('.width-btn');
+            const resArea = document.getElementById('resArea');
+            const resPaint = document.getElementById('resPaint');
+            const resPaintKg = document.getElementById('resPaintKg');
+            const resBeads = document.getElementById('resBeads');
+            let selectedWidth = 0.15;
+
+            function calculateEstimate() {
+                const length = parseFloat(calcLength.value);
+                lengthVal.textContent = `${length.toLocaleString('id-ID')} meter`;
+                const area = length * selectedWidth;
+                const paintKg = Math.round(area * 6.0);
+                const paintSak = Math.ceil(paintKg / 25);
+                const beadsKg = Math.round(area * 0.4);
+                resArea.textContent = `${Math.round(area).toLocaleString('id-ID')} m²`;
+                resPaint.textContent = `${paintSak.toLocaleString('id-ID')} sak`;
+                resPaintKg.textContent = `${paintKg.toLocaleString('id-ID')} kg`;
+                resBeads.textContent = `${beadsKg.toLocaleString('id-ID')} kg`;
+            }
+            calcLength.addEventListener('input', calculateEstimate);
+            widthBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    widthBtns.forEach(b => { b.classList.remove('bg-[#1D1D1F]', 'text-white'); b.classList.add('bg-white', 'text-[#1D1D1F]'); });
+                    btn.classList.remove('bg-white', 'text-[#1D1D1F]');
+                    btn.classList.add('bg-[#1D1D1F]', 'text-white');
+                    selectedWidth = parseFloat(btn.dataset.width);
+                    calculateEstimate();
+                });
+            });
+            calculateEstimate();
+
+            /* 7. WhatsApp contact */
+            window.selectMaterial = function(materialName) {
+                const message = `Halo CV. Sembilan Cipta Raya, saya ingin meminta informasi dan penawaran untuk ${materialName}.`;
+                const whatsappUrl = `https://wa.me/6287854801517?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            };
+        });
+    </script>
+</body>
+</html>

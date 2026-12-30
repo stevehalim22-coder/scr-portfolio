@@ -684,7 +684,7 @@
                 </button>
             </div>
         </div>
-        <div id="portfolioGrid" class="reveal flex gap-5 overflow-x-auto snap-x snap-mandatory pb-5" aria-label="Foto proyek portofolio"></div>
+        <div id="portfolioGrid" class="flex gap-5 overflow-x-auto snap-x snap-mandatory pb-5" aria-label="Foto proyek portofolio"></div>
     </section>
 
     <!-- 8. LEGALITAS & PROFIL PERUSAHAAN -->
@@ -1102,7 +1102,6 @@
                         <img src="${item.image}" alt="${item.alt}" loading="lazy" class="w-full h-full object-cover" />
                     </button>
                 `).join('');
-                portfolioGrid.classList.add('active');
                 portfolioGrid.scrollLeft = 0;
                 startPortfolioAutoplay();
             }
